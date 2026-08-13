@@ -407,6 +407,22 @@ footer .wrap {
   color: var(--mist-dark);
 }
 
+/* ---------- single post article ---------- */
+.post-hero { background: var(--ink); color: var(--paper); padding: 70px 0 56px; }
+.post-hero .post-cat { margin-bottom: 14px; }
+.post-hero h1 { font-size: clamp(26px, 4vw, 38px); line-height: 1.5; margin-top: 4px; }
+.post-hero .post-date { font-family: var(--label); font-size: 12px; letter-spacing: 0.08em; color: #a49d8b; margin-top: 16px; display: block; }
+
+.post-article { padding: 64px 0 96px; }
+.post-article .wrap { max-width: 720px; }
+.post-body { font-size: 15.5px; line-height: 2; color: #2a2823; }
+.post-body p { margin: 0 0 1.6em; }
+.post-body h2 { font-family: var(--sans); font-weight: 700; font-size: 20px; margin: 2em 0 0.8em; }
+.post-body img { margin: 2em 0; }
+.post-body a { color: var(--vermillion); text-decoration: underline; text-underline-offset: 3px; }
+.post-body ul, .post-body ol { padding-left: 1.4em; margin: 0 0 1.6em; }
+.post-body li { margin-bottom: 0.5em; }
+
 /* ---------- ad slot ---------- */
 .ad-slot {
   padding: 32px 0;
@@ -520,7 +536,10 @@ footer .wrap {
   grid-template-columns: 110px 1fr;
   gap: 24px;
   align-items: baseline;
+  transition: background 0.25s ease;
 }
+.post-card:hover { background: var(--paper-dim); }
+.post-card:hover h2 { color: var(--vermillion); }
 .post-card .post-date { font-family: var(--label); font-size: 11.5px; letter-spacing: 0.08em; color: var(--mist); }
 .post-card .post-cat {
   display: inline-block;

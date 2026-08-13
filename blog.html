@@ -37,18 +37,24 @@
 
 <section class="post-list">
   <div class="wrap">
-    <div class="post-grid">
-      <div class="post-card">
-        <span class="post-date">ー</span>
-        <div>
-          <span class="post-cat">お知らせ</span>
-          <h2>ブログを開設しました</h2>
-          <p>ここには制作の記録や、ゲームと関係のない雑記も含めて、気の向くまま書いていく予定です。次の更新をお楽しみに。</p>
-        </div>
-      </div>
-    </div>
+    <div class="post-grid" id="post-grid"></div>
   </div>
 </section>
+
+<script src="assets/posts-data.js"></script>
+<script>
+  const grid = document.getElementById('post-grid');
+  grid.innerHTML = BLOG_POSTS.map(post => `
+    <a class="post-card" href="posts/${post.id}.html" style="text-decoration:none; color:inherit;">
+      <span class="post-date">${post.date}</span>
+      <div>
+        <span class="post-cat">${post.category}</span>
+        <h2>${post.title}</h2>
+        <p>${post.excerpt}</p>
+      </div>
+    </a>
+  `).join('');
+</script>
 
 <!--
   Google AdSenseの広告タグは、審査が通ったら発行される <script>/<ins> のコードを
